@@ -29,8 +29,6 @@
 
 - **Ah-Netra (On-Device Industrial Defect Detection)** — Real-time Android quality-control assistant integrating **YOLOv8n** and quantized **Llama 3.2 1B** via **PyTorch & ExecuTorch** for local Snapdragon inference *(Bharat AI-SoC Challenge 2026–27)*.
 - **[Threat-Level Detection of Wild Animals using Audio Features](https://github.com/singh-anant/Threat-Level-Detection-of-Wild-Animals-using-Audio-Features)** — Multi-stage **R** bioacoustic classification pipeline extracting MFCCs and spectral features to train Random Forest models mapped to DEFRA hazard categories.
-- **Net Banking Customer Retention Analysis** — End-to-end **R** NLP and sentiment analysis pipeline built on 50,000 scraped Google Play Store reviews of YONO SBI.
-- **Indirect Prompt Injection in Autonomous AI Agents** — Research analysis of Data Spotlighting and Dual-Agent Validation defense architectures.
 
 ---
 
